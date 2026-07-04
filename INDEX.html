@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equipo Entre Pares – Panamá Oeste</title>
+  <meta name="description" content="Recursos de innovación educativa para directores y supervisores de Panamá Oeste. Prompts de IA, NotebookLM, Canva y ciberseguridad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&family=Great+Vibes&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🤝</span>
+        <span class="logo-text">Entre Pares <strong>Panamá Oeste</strong></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#prompts">Prompts IA</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#ciberseguridad">Ciberseguridad</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('prompts').scrollIntoView({behavior:'smooth'})">
+        ¡Empecemos!
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HEADER BANNER ====== -->
+  <div class="header-banner" id="inicio">
+    <img src="fondo-waves.png" alt="Fondo Entre Pares Panamá Oeste" class="header-banner-img" />
+  </div>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Innovación Educativa 2025–2026
+      </div>
+      <h1 class="hero-title">
+        Equipo <span class="gradient-text">Entre Pares</span><br/>
+        Panamá Oeste
+      </h1>
+      <p class="hero-subtitle">
+        Transformando la gestión educativa con inteligencia artificial,<br/>
+        herramientas digitales y buenas prácticas de seguridad.
+      </p>
+      <div class="facilitadores-card">
+        <div class="fac-label">✨ Facilitadores</div>
+        <div class="fac-names">
+          <div class="fac-item">
+            <div class="fac-avatar-icon">👩‍🏫</div>
+            <div>
+              <span class="fac-name-cursiva">Rosa Robles Pino</span>
+              <span class="fac-rol">Facilitadora · Panamá Oeste</span>
+            </div>
+          </div>
+          <div class="fac-divider-line"></div>
+          <div class="fac-item">
+            <div class="fac-avatar-icon">👨‍🏫</div>
+            <div>
+              <span class="fac-name-cursiva">José Luis Vergara</span>
+              <span class="fac-rol">Facilitador · Panamá Oeste</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a href="#prompts" class="btn-primary">Explorar Recursos</a>
+        <a href="#herramientas" class="btn-ghost">Ver Herramientas</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Desplázate</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </header>
+
+  <!-- ====== ENGANCHE DIRECTORS ====== -->
+  <section class="enganche-section">
+    <div class="container">
+      <div class="enganche-grid">
+        <div class="enganche-card" data-delay="0">
+          <div class="eng-icon-3d ei-rocket">🚀</div>
+          <h3>¿Listo para liderar el cambio?</h3>
+          <p>Los directores que adoptan IA hoy, son los líderes educativos del mañana. Tu centro puede ser referente regional.</p>
+        </div>
+        <div class="enganche-card" data-delay="100">
+          <div class="eng-icon-3d ei-clock">⏱️</div>
+          <h3>Recupera tu tiempo</h3>
+          <p>Reduce a minutos tareas administrativas que te tomaban horas. Más tiempo para lo que importa: tu comunidad educativa.</p>
+        </div>
+        <div class="enganche-card" data-delay="200">
+          <div class="eng-icon-3d ei-trophy">🏆</div>
+          <h3>Resultados comprobados</h3>
+          <p>Directores y supervisores de toda la región ya están mejorando sus indicadores de gestión con estas herramientas.</p>
+        </div>
+        <div class="enganche-card" data-delay="300">
+          <div class="eng-icon-3d ei-globe">🌐</div>
+          <h3>Red de colaboración</h3>
+          <p>Formas parte de una red de pares que comparte saberes y estrategias para elevar la calidad educativa en Panamá.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 7 PASOS PARA UN BUEN PROMPT ====== -->
+  <section class="section pasos-section" id="pasos-prompt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✨ Guía Esencial</div>
+        <h2 class="section-title">Los <span class="gradient-text">7 Pasos</span> para Redactar un Buen Prompt</h2>
+        <p class="section-desc">Domina el arte de comunicarte con la IA. Un prompt bien construido te da respuestas precisas, útiles y listas para usar.</p>
+      </div>
+
+      <div class="pasos-intro">
+        <div class="pi-icon">💡</div>
+        <div>
+          <strong>Un prompt es tu instrucción a la IA.</strong> Entre mejor lo construyas, mejor será la respuesta. Sigue estos 7 pasos y lograrás resultados profesionales desde el primer intento.
+        </div>
+      </div>
+
+      <div class="pasos-grid">
+
+        <div class="paso-card">
+          <div class="paso-num">01</div>
+          <div class="paso-icon-3d paso-c1">🎭</div>
+          <h3>Define el Rol</h3>
+          <p>Indícale a la IA qué papel debe asumir. Esto orienta el tono y la perspectiva de la respuesta.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>“Actúa como director de un centro educativo panameño con 15 años de experiencia...”</em>
+          </div>
+          <div class="paso-tip">🔑 Cuanto más específico sea el rol, mejor la respuesta</div>
+        </div>
+
+        <div class="paso-card">
+          <div class="paso-num">02</div>
+          <div class="paso-icon-3d paso-c2">🎯</div>
+          <h3>Establece el Objetivo</h3>
+          <p>Define claramente QUÉ quieres que la IA produzca. Sé directo y concreto con tu necesidad.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>“...redacta una circular oficial para docentes sobre la entrega de planes de clase.”</em>
+          </div>
+          <div class="paso-tip">🎯 Un objetivo por prompt = mejor resultado</div>
+        </div>
+
+        <div class="paso-card">
+          <div class="paso-num">03</div>
+          <div class="paso-icon-3d paso-c3">📊</div>
+          <h3>Proporciona Contexto</h3>
+          <p>Dá información de fondo relevante: dónde, para quién, cuándo y por qué. El contexto elimina ambiguüedades.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>"...Centro Educativo [nombre], Región Panamá Oeste, primer trimestre 2026, dirigido a 28 docentes."</em>
+          </div>
+          <div class="paso-tip">📌 Nombre, lugar, fecha y público = contexto completo</div>
+        </div>
+
+        <div class="paso-card">
+          <div class="paso-num">04</div>
+          <div class="paso-icon-3d paso-c4">📋</div>
+          <h3>Especifica el Formato</h3>
+          <p>Dile cómo debe presentarse la respuesta: lista, párrafos, tabla, esquema, correo, nota oficial, etc.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>“...Usa formato de nota oficial con encabezado, numeración y firma. Máximo 3 párrafos.”</em>
+          </div>
+          <div class="paso-tip">📝 Lista numerada, tabla o carta = tú decides la forma</div>
+        </div>
+
+        <div class="paso-card">
+          <div class="paso-num">05</div>
+          <div class="paso-icon-3d paso-c5">🎨</div>
+          <h3>Define el Tono y Estilo</h3>
+          <p>Indica si el texto debe ser formal, amigable, motivador, técnico, simple o académico. El tono cambia todo.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>“...Usa un tono formal pero motivador. Evita tecnicismos. El lenguaje debe ser comprensible para todos los docentes.”</em>
+          </div>
+          <div class="paso-tip">🎤 Tono formal, motivador, académico... tú lo eliges</div>
+        </div>
+
+        <div class="paso-card">
+          <div class="paso-num">06</div>
+          <div class="paso-icon-3d paso-c6">🚫</div>
+          <h3>Indica Restricciones</h3>
+          <p>Aclara qué NO debe incluir: sin palabras rebuscadas, sin introducciones largas, sin repetir información, etc.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplo:</span>
+            <em>“...No uses introducciones largas. No incluyas citas legales. No superes las 200 palabras.”</em>
+          </div>
+          <div class="paso-tip">⛔ Las restricciones evitan respuestas genéricas e innecesarias</div>
+        </div>
+
+        <div class="paso-card paso-card-full">
+          <div class="paso-num">07</div>
+          <div class="paso-icon-3d paso-c7">🔄</div>
+          <h3>Itera y Mejora</h3>
+          <p>Si la respuesta no es perfecta, pide ajustes en el mismo chat. La IA recuerda el contexto anterior y puede refinar la respuesta hasta que quede exactamente como la necesitas.</p>
+          <div class="paso-ejemplo">
+            <span class="pe-label">Ejemplos de ajuste:</span>
+            <em>“Házlo más breve.” &nbsp;•&nbsp; “Agrega un párrafo de motivación al inicio.” &nbsp;•&nbsp; “Cámbia el tono a más formal.” &nbsp;•&nbsp; “Ahora adaptálo para padres de familia.”</em>
+          </div>
+          <div class="paso-tip">🔁 El diálogo continuo con la IA es tu superpoder</div>
+        </div>
+
+      </div>
+
+      <!-- Prompt modelo completo -->
+      <div class="prompt-modelo">
+        <div class="pm-header">
+          <div class="pm-icon">⭐</div>
+          <div>
+            <h3>Prompt Modelo Completo</h3>
+            <p>Combina los 7 pasos en un solo prompt profesional listo para copiar</p>
+          </div>
+          <button class="copy-btn" onclick="copyText(this, 'Actúa como director de un centro educativo panameño con amplia experiencia en gestión administrativa (PASO 1 - ROL). Redacta una circular oficial para los docentes del Centro Educativo [nombre], Región Panamá Oeste, sobre la entrega de planes de clase del primer trimestre 2025 (PASO 2 - OBJETIVO y PASO 3 - CONTEXTO). El documento debe tener: número de circular, fecha, destinatarios, asunto, cuerpo en 3 párrafos con disposiciones numeradas, y firma del director (PASO 4 - FORMATO). Usa tono formal y motivador, lenguaje claro y sin tecnicismos (PASO 5 - TONO). No incluyas citas legales ni superes las 250 palabras (PASO 6 - RESTRICCIONES). Al final, sugiere 2 ajustes que podría pedirte para mejorar el documento (PASO 7 - ITERACIÓN).')">📋 Copiar</button>
+        </div>
+        <div class="pm-body">
+          <div class="pm-step"><span class="ps-tag ps-blue">ROL</span> Actúa como director de un centro educativo panameño con amplia experiencia en gestión administrativa.</div>
+          <div class="pm-step"><span class="ps-tag ps-teal">OBJETIVO</span> Redacta una circular oficial para los docentes sobre la entrega de planes de clase del primer trimestre 2026.</div>
+          <div class="pm-step"><span class="ps-tag ps-purple">CONTEXTO</span> Centro Educativo [nombre], Región Panamá Oeste, dirigida a [N°] docentes.</div>
+          <div class="pm-step"><span class="ps-tag ps-orange">FORMATO</span> Número de circular, fecha, destinatarios, asunto, cuerpo en 3 párrafos con disposiciones numeradas, firma del director.</div>
+          <div class="pm-step"><span class="ps-tag ps-amber">TONO</span> Formal y motivador. Lenguaje claro sin tecnicismos.</div>
+          <div class="pm-step"><span class="ps-tag ps-red">RESTRICCIONES</span> Sin citas legales. Máximo 250 palabras.</div>
+          <div class="pm-step"><span class="ps-tag ps-green">ITERACIÓN</span> Al final, sugiere 2 ajustes posibles para mejorar el documento.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== PROMPTS SECTION ====== -->
+  <section class="section" id="prompts">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">🤖 Inteligencia Artificial</div>
+        <h2 class="section-title">Prompts para la <span class="gradient-text">Gestión Escolar</span></h2>
+        <p class="section-desc">Copia y personaliza estos prompts en ChatGPT, Gemini o cualquier IA generativa. Solo cambia los datos entre [corchetes].</p>
+      </div>
+
+      <!-- NOTAS -->
+      <div class="prompt-category" id="cat-notas">
+        <div class="cat-header" onclick="toggleCategory('cat-notas')">
+          <div class="cat-icon-wrap cat-blue">📝</div>
+          <div>
+            <h3>Notas Oficiales</h3>
+            <p>Comunicaciones formales a docentes, padres y comunidad</p>
+          </div>
+          <span class="cat-toggle">▼</span>
+        </div>
+        <div class="cat-body">
+          <div class="prompt-grid">
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag blue">Nota a docentes</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Actúa como director de un centro educativo panameño. Redacta una nota oficial formal dirigida a los docentes del [nombre del centro] informando sobre [tema]. La nota debe incluir: número de nota, fecha, destinatario, asunto, cuerpo del mensaje (máximo 3 párrafos), y firma del director. Usa un tono respetuoso y claro. Centro: [nombre]. Región: Panamá Oeste.
+              </div>
+              <div class="prompt-use">💡 Uso: Reuniones, cambios de horario, entrega de documentos</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag purple">Nota a padres de familia</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Soy director(a) de [nombre del colegio], Panamá Oeste. Redacta una nota amigable pero formal para padres de familia sobre [motivo: reunión / actividad / solicitud]. Incluye fecha, hora, lugar y datos de contacto. Que sea breve (máximo 150 palabras), en español, y con un mensaje de apertura que invite a la participación activa.
+              </div>
+              <div class="prompt-use">💡 Uso: Escuelas de padres, entrega de boletines, actividades especiales</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag teal">Nota de felicitación</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Redacta una nota de reconocimiento para el(la) docente [nombre] del [nombre del centro] por su destacada labor en [logro específico]. El tono debe ser cálido, motivador y profesional. Incluye cómo este logro impacta positivamente a la comunidad educativa. Firmado por [director(a)].
+              </div>
+              <div class="prompt-use">💡 Uso: Reconocimiento de méritos, motivación del personal</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CIRCULARES -->
+      <div class="prompt-category" id="cat-circulares">
+        <div class="cat-header" onclick="toggleCategory('cat-circulares')">
+          <div class="cat-icon-wrap cat-purple">📢</div>
+          <div>
+            <h3>Circulares Institucionales</h3>
+            <p>Comunicados formales para toda la comunidad educativa</p>
+          </div>
+          <span class="cat-toggle">▼</span>
+        </div>
+        <div class="cat-body">
+          <div class="prompt-grid">
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag purple">Circular general</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Actúa como asistente administrativo de un centro educativo. Redacta una circular número [N°] del año [año] para el centro educativo [nombre], dirigida a [docentes / padres / toda la comunidad] sobre [tema]. Incluye: encabezado institucional con número y fecha, antecedentes (1 párrafo), disposiciones (lista numerada de 3 a 5 puntos), y cierre formal con firma del director(a) [nombre].
+              </div>
+              <div class="prompt-use">💡 Uso: Inicio de año, calendarios, normas institucionales</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag orange">Circular de evaluación</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Redacta una circular informativa para docentes sobre el proceso de evaluación del [trimestre/semestre] [período]. Incluye: fechas clave de entrega de notas, criterios del sistema SIACE, recordatorio de instrumentos de evaluación, y orientaciones sobre registro en el sistema. Centro: [nombre]. Director(a): [nombre]. Tono: oficial y motivador.
+              </div>
+              <div class="prompt-use">💡 Uso: Cierre de trimestre, recordatorio SIACE</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag teal">Circular de seguridad escolar</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Escribe una circular para toda la comunidad del centro [nombre] sobre protocolos de seguridad escolar para [período]. Incluye: normas de entrada y salida, protocolo en caso de emergencia, uso responsable de dispositivos móviles, y recordatorio de rutas de evacuación. Tono formal pero accesible para padres y estudiantes.
+              </div>
+              <div class="prompt-use">💡 Uso: Inicio de año, simulacros, actualización de protocolos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLANES -->
+      <div class="prompt-category" id="cat-planes">
+        <div class="cat-header" onclick="toggleCategory('cat-planes')">
+          <div class="cat-icon-wrap cat-orange">📊</div>
+          <div>
+            <h3>Entrega y Supervisión de Planes</h3>
+            <p>Comunicados para la revisión y entrega de planificaciones docentes</p>
+          </div>
+          <span class="cat-toggle">▼</span>
+        </div>
+        <div class="cat-body">
+          <div class="prompt-grid">
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag orange">Solicitud de planes de clase</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Redacta un comunicado formal del director(a) [nombre] del centro [nombre] solicitando a los docentes la entrega de sus planes de clase del [bimestre/trimestre] [período]. Incluye: fecha límite de entrega [fecha], formato requerido, a quién entregarlo, y consecuencias académico-administrativas del incumplimiento. Tono firme pero respetuoso.
+              </div>
+              <div class="prompt-use">💡 Uso: Inicio de bimestre, seguimiento académico</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag blue">Retroalimentación de planes</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Soy director(a) y acabo de revisar el plan de clase del docente [nombre] de la asignatura [materia]. El plan tiene las siguientes observaciones: [lista tus observaciones]. Redacta una nota de retroalimentación constructiva que motive al docente a mejorar, señale los aspectos positivos primero, y luego sugiera mejoras específicas de manera respetuosa y profesional.
+              </div>
+              <div class="prompt-use">💡 Uso: Supervisión pedagógica, acompañamiento docente</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag purple">Informe de supervisión de planes</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Genera un informe ejecutivo de supervisión de planes de clase del centro [nombre] para el [período]. Datos: [N°] docentes revisados, [N°] planes aprobados, [N°] con observaciones, [N°] sin entregar. Áreas de mejora detectadas: [lista]. Fortalezas encontradas: [lista]. El informe debe estar listo para enviarse al supervisor regional de Panamá Oeste.
+              </div>
+              <div class="prompt-use">💡 Uso: Informe a supervisión regional, rendición de cuentas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECUENCIAS DIDÁCTICAS -->
+      <div class="prompt-category" id="cat-secuencias">
+        <div class="cat-header" onclick="toggleCategory('cat-secuencias')">
+          <div class="cat-icon-wrap cat-teal">🎓</div>
+          <div>
+            <h3>Secuencias Didácticas</h3>
+            <p>Diseño de actividades de aprendizaje con IA generativa</p>
+          </div>
+          <span class="cat-toggle">▼</span>
+        </div>
+        <div class="cat-body">
+          <div class="prompt-grid">
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag teal">Secuencia didáctica completa</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Actúa como experto en diseño curricular para la educación básica panameña. Crea una secuencia didáctica para la asignatura [materia], grado [grado], tema: [tema]. Incluye: objetivo de aprendizaje (indicador de logro), actividades de inicio (motivación, 10 min), desarrollo (actividad principal, 25 min), cierre (síntesis/evaluación formativa, 10 min), recursos didácticos, y criterios de evaluación. Alinéala con el currículo panameño vigente.
+              </div>
+              <div class="prompt-use">💡 Uso: Planeación docente, modelaje en acompañamiento pedagógico</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag blue">Secuencia con enfoque STEM</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Diseña una secuencia didáctica con enfoque STEM para estudiantes de [grado] sobre [tema]. Incluye: problema real del entorno panameño que motive el aprendizaje, integración de al menos 2 asignaturas, actividad experimental o de construcción, uso de tecnología disponible en la escuela, y rúbrica de evaluación por competencias. Duración total: [N°] sesiones de [tiempo] minutos.
+              </div>
+              <div class="prompt-use">💡 Uso: Proyectos interdisciplinarios, ferias científicas</div>
+            </div>
+            <div class="prompt-card">
+              <div class="prompt-header">
+                <span class="prompt-tag orange">Diferenciación para estudiantes</span>
+                <button class="copy-btn" onclick="copyPrompt(this)">📋 Copiar</button>
+              </div>
+              <div class="prompt-text">
+                Tengo una clase de [grado] con estudiantes de distintos niveles de aprendizaje. Adapta la siguiente actividad para 3 niveles: básico (necesita apoyo), intermedio (va al ritmo esperado) y avanzado (necesita desafío extra). Actividad original: [describe la actividad]. Asignatura: [materia]. Mantén el mismo objetivo pero ajusta la complejidad, los materiales y las instrucciones para cada nivel.
+              </div>
+              <div class="prompt-use">💡 Uso: Inclusión educativa, atención a la diversidad</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== HERRAMIENTAS ====== -->
+  <section class="section dark-section" id="herramientas">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag light">🛠️ Herramientas Digitales</div>
+        <h2 class="section-title light">Potencia tu Gestión con <span class="gradient-text">IA y Diseño</span></h2>
+        <p class="section-desc light">Dos plataformas que están revolucionando la gestión educativa. Aprende a usarlas como un experto.</p>
+      </div>
+      <div class="tools-container">
+
+        <!-- NOTEBOOKLM -->
+        <div class="tool-panel">
+          <div class="tool-header notebooklm">
+            <div class="tool-logo">
+              <div class="tool-icon-3d ticon-nb">📚</div>
+              <div>
+                <h3>NotebookLM</h3>
+                <p>Tu asistente de análisis documental</p>
+              </div>
+            </div>
+            <div class="tool-badge">Gratis con cuenta Google</div>
+          </div>
+          <div class="tool-body">
+            <div class="tool-intro">
+              <strong>¿Qué es NotebookLM?</strong> Es una herramienta de Google que analiza tus documentos (PDFs, informes, leyes, planes) y te permite hacerle preguntas en lenguaje natural. Como tener un experto que leyó todo tu archivo.
+            </div>
+            <h4 class="use-title">📌 Casos de uso para directores y supervisores</h4>
+            <div class="use-cards">
+              <div class="use-card">
+                <div class="use-icon-3d ui-blue">📋</div>
+                <div>
+                  <strong>Analizar el Decreto Ejecutivo 305</strong>
+                  <p>Sube el documento y pregunta: <em>"¿Cuáles son las funciones del director según este decreto?"</em> o <em>"¿Qué dice sobre evaluación docente?"</em></p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-teal">📊</div>
+                <div>
+                  <strong>Revisar informes estadísticos</strong>
+                  <p>Carga tus informes de matrícula o deserción y pregunta: <em>"¿En qué grados hay mayor deserción?"</em> o <em>"Resume los principales hallazgos."</em></p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-purple">📝</div>
+                <div>
+                  <strong>Comparar planes de estudio</strong>
+                  <p>Sube los planes de 3 docentes y pide: <em>"¿Cuál de estos planes está mejor alineado con el indicador de logro?"</em></p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-amber">🎙️</div>
+                <div>
+                  <strong>Podcast automático</strong>
+                  <p>NotebookLM puede generar un audio-podcast de tus documentos. ¡Comparte la circular como nota de voz educativa para tu equipo docente!</p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-green">❓</div>
+                <div>
+                  <strong>Preparar reuniones de personal</strong>
+                  <p>Sube el acta anterior y pide: <em>"Genera 5 preguntas de seguimiento para la próxima reunión basadas en los acuerdos pendientes."</em></p>
+                </div>
+              </div>
+            </div>
+            <div class="tool-prompt-example">
+              <div class="tpe-label">💬 Prompt ejemplo en NotebookLM</div>
+              <div class="tpe-text">"Analiza los documentos que subí (plan de mejora, informe de notas, actas de reunión). ¿Cuáles son las 3 principales brechas académicas que debo abordar como director? Organiza la respuesta por prioridad y sugiere una acción concreta para cada una."</div>
+              <button class="copy-btn alt" onclick="copyText(this, 'Analiza los documentos que subí (plan de mejora, informe de notas, actas de reunión). ¿Cuáles son las 3 principales brechas académicas que debo abordar como director? Organiza la respuesta por prioridad y sugiere una acción concreta para cada una.')">📋 Copiar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CANVA -->
+        <div class="tool-panel">
+          <div class="tool-header canva">
+            <div class="tool-logo">
+              <div class="tool-icon-3d ticon-cnv">🎨</div>
+              <div>
+                <h3>Canva Educativo</h3>
+                <p>Diseño profesional sin ser diseñador</p>
+              </div>
+            </div>
+            <div class="tool-badge canva-badge">Gratis para docentes</div>
+          </div>
+          <div class="tool-body">
+            <div class="tool-intro">
+              <strong>¿Por qué Canva?</strong> Canva for Education es 100% gratuito para docentes verificados. Permite crear comunicados, presentaciones, infografías y materiales educativos de nivel profesional en minutos.
+            </div>
+            <h4 class="use-title">📌 Proyectos para tu gestión educativa</h4>
+            <div class="use-cards">
+              <div class="use-card">
+                <div class="use-icon-3d ui-orange">📣</div>
+                <div>
+                  <strong>Circulares visuales</strong>
+                  <p>Diseña circulares con el membrete de tu centro, colores institucionales y tipografía profesional. <em>Plantilla sugerida: "Anuncio escolar moderno"</em></p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-indigo">🎯</div>
+                <div>
+                  <strong>Presentaciones de datos</strong>
+                  <p>Convierte tus estadísticas de matrícula, asistencia o rendimiento en gráficos visuales impactantes para presentar a la supervisión regional.</p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-pink">📱</div>
+                <div>
+                  <strong>Posts para WhatsApp/redes</strong>
+                  <p>Crea comunicados en formato cuadrado (1080x1080) para grupos de padres y docentes. Profesional y rápido.</p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-sky">🖼️</div>
+                <div>
+                  <strong>Infografías de normas</strong>
+                  <p>Convierte el reglamento escolar, normas de convivencia o protocolo de evaluación en una infografía visual que sea fácil de leer y compartir.</p>
+                </div>
+              </div>
+              <div class="use-card">
+                <div class="use-icon-3d ui-lime">🗓️</div>
+                <div>
+                  <strong>Calendario escolar visual</strong>
+                  <p>Diseña un calendario mensual con actividades, fechas de entrega y eventos especiales. Imprime y coloca en la sala de maestros.</p>
+                </div>
+              </div>
+            </div>
+            <div class="tool-prompt-example canva-ex">
+              <div class="tpe-label">💬 Prompt para usar Magic Write de Canva</div>
+              <div class="tpe-text">"Escribe el texto para una circular escolar sobre el inicio del período de evaluaciones. Tono: formal y motivador. Centro educativo: [nombre]. Fechas: [fecha inicio] al [fecha fin]. Incluye un recordatorio amigable para padres sobre el apoyo en casa."</div>
+              <button class="copy-btn alt" onclick="copyText(this, 'Escribe el texto para una circular escolar sobre el inicio del período de evaluaciones. Tono: formal y motivador. Centro educativo: [nombre]. Fechas: [fecha inicio] al [fecha fin]. Incluye un recordatorio amigable para padres sobre el apoyo en casa.')">📋 Copiar</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CIBERSEGURIDAD ====== -->
+  <section class="section" id="ciberseguridad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag danger">🛡️ Ciberseguridad</div>
+        <h2 class="section-title">Protege tu <span class="gradient-text-danger">Correo Institucional</span></h2>
+        <p class="section-desc">Los ataques de phishing a cuentas educativas están en aumento. ¡Aprende a identificarlos y protegerte!</p>
+      </div>
+
+      <div class="phishing-alert">
+        <div class="phishing-icon-3d">⚠️</div>
+        <div>
+          <h3>¡Alerta Activa de Phishing!</h3>
+          <p>Se han detectado correos maliciosos que suplantan la identidad del MEDUCA, SENNIAF y otras entidades gubernamentales panameñas. Estos correos buscan robar tus credenciales institucionales. <strong>No hagas clic en enlaces sospechosos.</strong></p>
+        </div>
+      </div>
+
+      <div class="cyber-section">
+        <h3 class="cyber-title">🔍 ¿Cómo identificar un correo de phishing?</h3>
+        <div class="phishing-signals">
+          <div class="signal-card red">
+            <div class="signal-icon-3d si-red">🚩</div>
+            <h4>Señales de alerta</h4>
+            <ul>
+              <li>El remitente usa un dominio extraño (ej: meduca@gmail.com en lugar de @meduca.gob.pa)</li>
+              <li>Te piden usuario y contraseña por correo</li>
+              <li>Crean urgencia: "Tu cuenta será suspendida en 24 horas"</li>
+              <li>Tienen errores ortográficos o frases raras</li>
+              <li>El enlace no coincide con la URL real al pasar el cursor</li>
+              <li>Te piden descargar un archivo adjunto inesperado</li>
+            </ul>
+          </div>
+          <div class="signal-card green">
+            <div class="signal-icon-3d si-green">✅</div>
+            <h4>Correos legítimos del MEDUCA</h4>
+            <ul>
+              <li>Siempre terminan en <strong>@meduca.gob.pa</strong></li>
+              <li>No solicitan contraseñas por email</li>
+              <li>Tienen logo institucional oficial</li>
+              <li>No tienen links acortados (bit.ly, tinyurl)</li>
+              <li>Puedes verificar llamando a la institución</li>
+              <li>Tienen firma digital o número de contacto oficial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="cyber-title mt-40">🔐 10 Tips para proteger tu cuenta institucional</h3>
+      <div class="tips-grid">
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 01</div>
+          <div class="tip-icon-3d ti-1">🔑</div>
+          <h4>Contraseña fuerte y única</h4>
+          <p>Usa al menos 12 caracteres mezclando mayúsculas, números y símbolos. Nunca reutilices contraseñas de otras cuentas.</p>
+          <div class="tip-example">Ejemplo: <code>Dir3ct0r@PaOest3!</code></div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 02</div>
+          <div class="tip-icon-3d ti-2">📱</div>
+          <h4>Activa la verificación en 2 pasos</h4>
+          <p>Habilita el 2FA en tu cuenta Google institucional. Así, aunque roben tu contraseña, no podrán entrar sin tu teléfono.</p>
+          <div class="tip-example">Cuenta Google → Seguridad → 2 pasos</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 03</div>
+          <div class="tip-icon-3d ti-3">🔗</div>
+          <h4>Verifica los enlaces antes de hacer clic</h4>
+          <p>Pasa el cursor sobre el enlace sin hacer clic. Verifica que la URL mostrada corresponde al sitio oficial esperado.</p>
+          <div class="tip-example">⚠️ meduca-panama.net ≠ meduca.gob.pa</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 04</div>
+          <div class="tip-icon-3d ti-4">📎</div>
+          <h4>Cuidado con archivos adjuntos</h4>
+          <p>No abras archivos .exe, .zip o .docm inesperados. Usa VirusTotal.com para escanearlos primero.</p>
+          <div class="tip-example">Sitio seguro: virustotal.com</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 05</div>
+          <div class="tip-icon-3d ti-5">🌐</div>
+          <h4>Usa redes Wi-Fi seguras</h4>
+          <p>Evita acceder a tu correo institucional desde Wi-Fi públicos. Usa datos móviles o VPN si es necesario.</p>
+          <div class="tip-example">VPN gratuita: ProtonVPN</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 06</div>
+          <div class="tip-icon-3d ti-6">🔒</div>
+          <h4>Cierra sesión siempre</h4>
+          <p>Al terminar en computadoras compartidas, cierra sesión explícitamente. No basta con cerrar la ventana.</p>
+          <div class="tip-example">Ctrl+Shift+Q en Gmail cierra todo</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 07</div>
+          <div class="tip-icon-3d ti-7">🔔</div>
+          <h4>Activa alertas de actividad</h4>
+          <p>Google te notificará si alguien intenta acceder desde un dispositivo desconocido. Revisa los accesos periódicamente.</p>
+          <div class="tip-example">Gmail → Actividad de la cuenta</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 08</div>
+          <div class="tip-icon-3d ti-8">🚫</div>
+          <h4>Nunca compartas tu contraseña</h4>
+          <p>Ningún técnico del MEDUCA ni soporte de Google necesita tu contraseña. Si alguien la pide, es fraude.</p>
+          <div class="tip-example">Reporte: soporte.ti@meduca.gob.pa</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 09</div>
+          <div class="tip-icon-3d ti-9">🔄</div>
+          <h4>Actualiza tu contraseña regularmente</h4>
+          <p>Cambia tu contraseña cada 3 meses. Usa un gestor de contraseñas como Bitwarden para no olvidarlas.</p>
+          <div class="tip-example">Gestor gratuito: bitwarden.com</div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">TIP 10</div>
+          <div class="tip-icon-3d ti-10">📣</div>
+          <h4>Reporta correos sospechosos</h4>
+          <p>Si recibes phishing, repórtalo a tu supervisor y al equipo TI inmediatamente. Así proteges a toda tu comunidad.</p>
+          <div class="tip-example">En Gmail: ⋮ → Denunciar phishing</div>
+        </div>
+
+      </div>
+
+      <div class="phishing-example-section">
+        <h3 class="cyber-title">👁️ Correo falso vs. correo legítimo</h3>
+        <div class="compare-grid">
+          <div class="compare-card fake">
+            <div class="compare-label">❌ CORREO FALSO (Phishing)</div>
+            <div class="email-mock">
+              <div class="em-field"><span>De:</span> meduca-panama@gmail.com</div>
+              <div class="em-field"><span>Asunto:</span> URGENTE: Su cuenta será desactivada</div>
+              <div class="em-body">
+                Estimado Director,<br/><br/>
+                Su cuenta institutcional ha sido comprometida. Haga clic inmediatamente para verificar su identidad y evitar la suspensión en 24 horas.<br/><br/>
+                <span class="fake-link">🔗 http://bit.ly/meduca-login-verify</span><br/><br/>
+                Dept. de Seguridad MEDUCA
+              </div>
+            </div>
+            <ul class="compare-flags">
+              <li>🚩 Dominio @gmail.com (no oficial)</li>
+              <li>🚩 Urgencia artificial</li>
+              <li>🚩 Error ortográfico: "institutcional"</li>
+              <li>🚩 Enlace acortado bit.ly</li>
+            </ul>
+          </div>
+          <div class="compare-card real">
+            <div class="compare-label">✅ CORREO LEGÍTIMO</div>
+            <div class="email-mock">
+              <div class="em-field"><span>De:</span> soporte@meduca.gob.pa</div>
+              <div class="em-field"><span>Asunto:</span> Actualización del sistema SIACE – Primer trimestre</div>
+              <div class="em-body">
+                Estimado(a) Director(a):<br/><br/>
+                Le informamos que estará disponible la actualización del módulo de registro en SIACE. Para acceder, ingrese directamente a su portal institucional en:<br/><br/>
+                <span class="real-link">🔗 https://siace.meduca.gob.pa</span><br/><br/>
+                Ante cualquier consulta, comuníquese al 800-MEDUCA.<br/>
+                Dirección Nacional de Tecnología Educativa.
+              </div>
+            </div>
+            <ul class="compare-flags ok">
+              <li>✅ Dominio oficial @meduca.gob.pa</li>
+              <li>✅ Sin urgencia ni presión</li>
+              <li>✅ Enlace completo y verificable</li>
+              <li>✅ Número de contacto oficial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== RECURSOS ADICIONALES ====== -->
+  <section class="section dark-section" id="recursos">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag light">📦 Recursos</div>
+        <h2 class="section-title light">Herramientas <span class="gradient-text">Recomendadas</span></h2>
+        <p class="section-desc light">Explora estas plataformas gratuitas para potenciar tu gestión educativa.</p>
+      </div>
+      <div class="resources-grid">
+        <a href="https://notebooklm.google.com" target="_blank" class="resource-card" id="res-notebooklm">
+          <div class="res-icon-3d ri-nb">📚</div>
+          <h4>NotebookLM</h4>
+          <p>Analiza documentos con IA</p>
+          <span class="res-tag free">Gratis</span>
+        </a>
+        <a href="https://canva.com/education" target="_blank" class="resource-card" id="res-canva">
+          <div class="res-icon-3d ri-canva">🎨</div>
+          <h4>Canva Education</h4>
+          <p>Diseño para docentes</p>
+          <span class="res-tag free">Gratis docentes</span>
+        </a>
+        <a href="https://gemini.google.com" target="_blank" class="resource-card" id="res-gemini">
+          <div class="res-icon-3d ri-gem">✨</div>
+          <h4>Google Gemini</h4>
+          <p>IA generativa de Google</p>
+          <span class="res-tag free">Gratis</span>
+        </a>
+        <a href="https://chatgpt.com" target="_blank" class="resource-card" id="res-chatgpt">
+          <div class="res-icon-3d ri-gpt">🤖</div>
+          <h4>ChatGPT</h4>
+          <p>Asistente de IA OpenAI</p>
+          <span class="res-tag free">Gratis</span>
+        </a>
+        <a href="https://bitwarden.com" target="_blank" class="resource-card" id="res-bitwarden">
+          <div class="res-icon-3d ri-bw">🔐</div>
+          <h4>Bitwarden</h4>
+          <p>Gestor de contraseñas seguro</p>
+          <span class="res-tag free">Gratis</span>
+        </a>
+        <a href="https://virustotal.com" target="_blank" class="resource-card" id="res-virustotal">
+          <div class="res-icon-3d ri-vt">🔬</div>
+          <h4>VirusTotal</h4>
+          <p>Escanea archivos sospechosos</p>
+          <span class="res-tag free">Gratis</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🤝</span>
+          <div>
+            <strong>Equipo Entre Pares – Panamá Oeste</strong>
+            <p>Rosa Robles Pino &nbsp;|&nbsp; José Luis Vergara</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#prompts">Prompts IA</a>
+          <a href="#herramientas">Herramientas</a>
+          <a href="#ciberseguridad">Ciberseguridad</a>
+          <a href="#recursos">Recursos</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025–2026 Equipo Entre Pares Panamá Oeste · Recursos educativos para directores y supervisores · <span class="region-tag">Región Educativa Panamá Oeste</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
